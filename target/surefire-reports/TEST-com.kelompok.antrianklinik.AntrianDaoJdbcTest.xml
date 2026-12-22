@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.kelompok.antrianklinik.AntrianDaoJdbcTest" time="1.413" tests="3" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.kelompok.antrianklinik.AntrianDaoJdbcTest" time="1.488" tests="3" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="23"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="user.country" value="ID"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-23\bin"/>
-    <property name="sun.java.command" value="C:\Users\hp\AppData\Local\Temp\surefire14115770112873569052\surefirebooter-20261222193441783_3.jar C:\Users\hp\AppData\Local\Temp\surefire14115770112873569052 2026-12-22T19-34-41_465-jvmRun1 surefire-20261222193441783_1tmp surefire_0-20261222193441783_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\hp\AppData\Local\Temp\surefire3212454723677791210\surefirebooter-20261222195021931_3.jar C:\Users\hp\AppData\Local\Temp\surefire3212454723677791210 2026-12-22T19-50-21_608-jvmRun1 surefire-20261222195021931_1tmp surefire_0-20261222195021931_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="D:\SEMESTER 3\PBO\Praktikum\week16 [UAS]\AntrianKlinik\target\test-classes;D:\SEMESTER 3\PBO\Praktikum\week16 [UAS]\AntrianKlinik\target\classes;C:\Users\hp\.m2\repository\org\postgresql\postgresql\42.7.3\postgresql-42.7.3.jar;C:\Users\hp\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\hp\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.2\junit-jupiter-5.10.2.jar;C:\Users\hp\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\hp\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\hp\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\hp\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\hp\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.2\junit-jupiter-params-5.10.2.jar;C:\Users\hp\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\hp\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\hp\AppData\Local\Temp\surefire14115770112873569052\surefirebooter-20261222193441783_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\hp\AppData\Local\Temp\surefire3212454723677791210\surefirebooter-20261222195021931_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="23.0.2+7-58"/>
@@ -59,7 +59,7 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="67.0"/>
   </properties>
-  <testcase name="testCariSemua" classname="com.kelompok.antrianklinik.AntrianDaoJdbcTest" time="0.735"/>
-  <testcase name="testKoneksiDatabaseBerhasil" classname="com.kelompok.antrianklinik.AntrianDaoJdbcTest" time="0.182"/>
-  <testcase name="testSimpanCariDanPerbaruiStatus" classname="com.kelompok.antrianklinik.AntrianDaoJdbcTest" time="0.489"/>
+  <testcase name="testCariSemua" classname="com.kelompok.antrianklinik.AntrianDaoJdbcTest" time="0.764"/>
+  <testcase name="testKoneksiDatabaseBerhasil" classname="com.kelompok.antrianklinik.AntrianDaoJdbcTest" time="0.197"/>
+  <testcase name="testSimpanCariDanPerbaruiStatus" classname="com.kelompok.antrianklinik.AntrianDaoJdbcTest" time="0.52"/>
 </testsuite>
